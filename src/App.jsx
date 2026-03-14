@@ -1,9 +1,7 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
-import Home from "./screens/Home";
-import LogoScreen from "./screens/LogoScreen.jsx";
-import Signup from "./screens/Signup.jsx";
-import Login from "./screens/Login.jsx";
+import { Route, BrowserRouter as Router, Routes } from "react-router-dom";
+import Calendar from "./screens/Calendar.jsx";
+import Graph from "./screens/Graph.jsx";
 import "/src/App.css";
 
 function App() {
@@ -11,9 +9,8 @@ function App() {
         <div className="app">
             <Router>
                 <Routes>
-                    <Route path="/" element={<LogoScreen />} />
-                    <Route path="/" element={<Signup />} />
-                    <Route path="/" element={<Login />} />
+                    <Route path="/" element={<Graph />} />
+                    <Route path="/calendar" element={<Calendar />} />
                 </Routes>
             </Router>
         </div>
